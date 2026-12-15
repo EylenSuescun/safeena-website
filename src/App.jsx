@@ -34,13 +34,13 @@ const content = {
       title: <>This Christmas,<br />gift moments<br /><em>with origin.</em></>,
       body: 'A holiday collection that brings Colombian specialty coffee and the stories of Antioquia’s origins to the people you care about.',
       highlights: ['Two Antioquia origins', 'Colombian specialty coffee', 'Drip Coffee, wherever you are'],
-      cta: 'Ask about Christmas kits',
-      note: 'Contact us to confirm current kit contents and availability.',
+      cta: 'Ask prices on WhatsApp',
+      note: 'Message us on WhatsApp for prices, availability and orders.',
       imageAlt: 'SAFEENA Christmas coffee campaign with Don Carlos, Villa Martín, Drip Coffee sachets and a red-ribbon gift.',
       catalogEyebrow: 'THE CHRISTMAS COLLECTION',
       catalogTitle: 'Choose the moment to share.',
       catalogBody: 'Four gift options featuring Colombian specialty coffee. Ask us about current prices and availability.',
-      kitCta: 'Ask price & availability',
+      kitCta: 'Order on WhatsApp',
       kits: [
         { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 Don Carlos coffee (500 g) + 4 Drip Coffees (4 × 10 g)', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', alt: 'Don Carlos Christmas coffee kit with a 500 g bag and four Drip Coffee sachets.' },
         { id: 'don-carlos-454g', image: '/images/kit-don-carlos-454g.png', name: 'Don Carlos · 1 lb', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 Don Carlos coffee (454 g / 1 lb) + 4 Drip Coffees (4 × 10 g)', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', alt: 'Don Carlos Christmas coffee kit with a 454 g, one-pound bag and four Drip Coffee sachets.' },
@@ -222,13 +222,13 @@ const content = {
       title: <>Esta Navidad,<br />regala momentos<br /><em>que tienen origen.</em></>,
       body: 'Una colección para compartir café colombiano de especialidad y las historias de origen de Antioquia con quienes más quieres.',
       highlights: ['Dos orígenes de Antioquia', 'Café colombiano de especialidad', 'Drip Coffee para preparar donde estés'],
-      cta: 'Consultar kits navideños',
-      note: 'Escríbenos para confirmar el contenido y la disponibilidad actuales.',
+      cta: 'Consultar precios por WhatsApp',
+      note: 'Escríbenos por WhatsApp para consultar precios, disponibilidad y pedidos.',
       imageAlt: 'Campaña navideña SAFEENA con los cafés Don Carlos, Villa Martín, sobres de Drip Coffee y un regalo con cinta roja.',
       catalogEyebrow: 'LA COLECCIÓN NAVIDEÑA',
       catalogTitle: 'Elige cómo compartir el origen.',
       catalogBody: 'Cuatro opciones de regalo con café colombiano de especialidad. Consúltanos los precios y la disponibilidad actuales.',
-      kitCta: 'Consultar precio y disponibilidad',
+      kitCta: 'Pedir por WhatsApp',
       kits: [
         { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 café Don Carlos (500 g) + 4 Drip Coffees (4 × 10 g)', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', alt: 'Kit navideño Don Carlos con bolsa de 500 g y cuatro sobres de Drip Coffee.' },
         { id: 'don-carlos-454g', image: '/images/kit-don-carlos-454g.png', name: 'Don Carlos · 1 lb', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 café Don Carlos (454 g / 1 lb) + 4 Drip Coffees (4 × 10 g)', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', alt: 'Kit navideño Don Carlos con bolsa de 454 g, una libra, y cuatro sobres de Drip Coffee.' },
@@ -385,6 +385,16 @@ const content = {
 
 const InstagramAsiaLink = 'https://www.instagram.com/safeena.coffee/'
 const InstagramLatamLink = 'https://www.instagram.com/safeena_coffeelatam/'
+const WhatsAppKitsLink = (kitName, language) => {
+  const message = language === 'es'
+    ? kitName
+      ? `Hola SAFEENA, me interesa ${kitName}. ¿Me compartes el precio, la disponibilidad y cómo hacer el pedido?`
+      : 'Hola SAFEENA, quisiera consultar los precios y la disponibilidad de los kits navideños.'
+    : kitName
+      ? `Hello SAFEENA, I’m interested in ${kitName}. Please share its price, availability and how to order.`
+      : 'Hello SAFEENA, please share the prices and availability of your Christmas kits.'
+  return `https://wa.me/573197145828?text=${encodeURIComponent(message)}`
+}
 
 function Logo({ language }) {
   return (
@@ -1041,7 +1051,7 @@ function SafeenaWebsite() {
                 <li key={highlight}><span>0{index + 1}</span>{highlight}</li>
               ))}
             </ul>
-            <a className="button button--cream christmas-kits__cta" href={InstagramLatamLink} target="_blank" rel="noreferrer">
+            <a className="button button--cream christmas-kits__cta" href={WhatsAppKitsLink(null, language)} target="_blank" rel="noreferrer">
               {t.christmasKits.cta}<Arrow diagonal />
             </a>
             <p className="christmas-kits__note">{t.christmasKits.note}</p>
@@ -1068,7 +1078,7 @@ function SafeenaWebsite() {
                   <h3>{kit.name}</h3>
                   <p className="kit-card__contents">{kit.contents}</p>
                   <p className="kit-card__profile">{kit.profile}</p>
-                  <a className="kit-card__link" href={InstagramLatamLink} target="_blank" rel="noreferrer">{t.christmasKits.kitCta}<Arrow diagonal /></a>
+                  <a className="kit-card__link" href={WhatsAppKitsLink(kit.name, language)} target="_blank" rel="noreferrer">{t.christmasKits.kitCta}<Arrow diagonal /></a>
                 </div>
               </article>
             ))}
