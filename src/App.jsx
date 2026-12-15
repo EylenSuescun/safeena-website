@@ -40,6 +40,7 @@ const content = {
       catalogEyebrow: 'THE CHRISTMAS COLLECTION',
       catalogTitle: 'Choose the moment to share.',
       catalogBody: 'Four gift options featuring Colombian specialty coffee, with suggested prices in Colombian pesos.',
+      serviceArea: 'Orders are handled from Bogotá, Colombia. We currently ship within Colombia only.',
       priceLabel: 'SUGGESTED RETAIL PRICE',
       kitCta: 'Order on WhatsApp',
       kits: [
@@ -229,6 +230,7 @@ const content = {
       catalogEyebrow: 'LA COLECCIÓN NAVIDEÑA',
       catalogTitle: 'Elige cómo compartir el origen.',
       catalogBody: 'Cuatro opciones de regalo con café colombiano de especialidad y precios sugeridos en pesos colombianos.',
+      serviceArea: 'Atendemos los pedidos desde Bogotá, Colombia. Por ahora, hacemos envíos únicamente dentro del país.',
       priceLabel: 'PRECIO SUGERIDO DE VENTA',
       kitCta: 'Pedir por WhatsApp',
       kits: [
@@ -1068,6 +1070,7 @@ function SafeenaWebsite() {
             </div>
             <p>{t.christmasKits.catalogBody}</p>
           </div>
+          <p className="kit-catalog__service-area"><span>BOGOTÁ · COLOMBIA</span>{t.christmasKits.serviceArea}</p>
           <div className="kit-catalog__grid">
             {t.christmasKits.kits.map((kit, index) => (
               <article className="kit-card" key={kit.id}>
