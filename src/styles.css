@@ -434,6 +434,9 @@ button { color: inherit; }
 .kit-card__copy h3 { margin: 0; color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: clamp(20px, 2vw, 25px); font-weight: 400; letter-spacing: -.035em; line-height: 1.12; }
 .kit-card__contents { margin: 12px 0 0; color: #4e584f; font-size: 10px; line-height: 1.65; }
 .kit-card__profile { margin: 13px 0 0; padding-top: 11px; border-top: 1px solid var(--line); color: #74776d; font-size: 9px; line-height: 1.65; }
+.kit-card__price { display: flex; flex-direction: column; gap: 5px; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
+.kit-card__price span { color: #777b70; font-size: 7px; font-weight: 750; letter-spacing: .11em; }
+.kit-card__price strong { color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 400; letter-spacing: -.04em; line-height: 1; }
 .kit-card__link { display: inline-flex; align-items: center; gap: 8px; width: fit-content; margin-top: auto; padding-top: 18px; color: var(--red); font-size: 8px; font-weight: 750; letter-spacing: .05em; }
 .kit-card__link .arrow { transition: transform .2s ease; }
 .kit-card__link:hover .arrow { transform: translate(2px, -2px); }
