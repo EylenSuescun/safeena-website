@@ -404,6 +404,21 @@ button { color: inherit; }
 .value-card h3 { margin: 0 0 11px; color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: 22px; font-weight: 400; }
 .value-card p { max-width: 320px; margin: 0; color: #74776d; font-size: 11px; line-height: 1.8; }
 
+.christmas-kits { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: stretch; gap: 0; margin-block: 64px 100px; padding: 13px; color: var(--paper-light); background: #193b30; }
+.christmas-kits__visual { position: relative; min-width: 0; overflow: hidden; background: #271c12; }
+.christmas-kits__visual img { display: block; width: 100%; height: 100%; min-height: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.christmas-kits__image-note { position: absolute; right: 15px; bottom: 15px; padding: 8px 10px; border: 1px solid rgba(255,255,255,.58); color: white; background: rgba(23,42,31,.45); font-size: 7px; font-weight: 750; letter-spacing: .15em; }
+.christmas-kits__copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 72px); }
+.christmas-kits__copy .eyebrow { color: #e6bd81; }
+.christmas-kits__copy h2 { margin: 0; color: var(--paper-light); font-family: Georgia, "Times New Roman", serif; font-size: clamp(39px, 4.8vw, 66px); font-weight: 400; letter-spacing: -.055em; line-height: .99; }
+.christmas-kits__copy h2 em { color: #f07958; font-weight: 400; }
+.christmas-kits__body { max-width: 520px; margin: 21px 0 0; color: rgba(250,247,239,.76); font-size: 12px; line-height: 1.8; }
+.christmas-kits__highlights { display: grid; gap: 0; margin: 21px 0 25px; padding: 0; list-style: none; }
+.christmas-kits__highlights li { display: flex; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid rgba(250,247,239,.16); color: rgba(250,247,239,.9); font-family: Georgia, "Times New Roman", serif; font-size: 14px; }
+.christmas-kits__highlights li span { color: #e98767; font-family: ui-sans-serif, system-ui, sans-serif; font-size: 8px; font-weight: 750; letter-spacing: .12em; }
+.christmas-kits__cta { width: max-content; max-width: 100%; }
+.christmas-kits__note { margin: 12px 0 0; color: rgba(250,247,239,.62); font-size: 9px; line-height: 1.6; }
+
 .partner-band { position: relative; overflow: hidden; color: var(--paper-light); background: var(--red); }
 .partner-band::before { content: ""; position: absolute; inset: 0; opacity: .15; background-image: radial-gradient(rgba(255,255,255,.85) .55px, transparent .55px); background-size: 6px 6px; mask-image: linear-gradient(90deg, transparent, #000 80%); }
 .partner-band__inner { position: relative; display: grid; grid-template-columns: 130px minmax(0, 1fr) 210px; gap: 18px; align-items: center; min-height: 390px; padding-block: 74px; }
@@ -468,6 +483,8 @@ button { color: inherit; }
   .producer-page__specs dd { font-size: 18px; }
   .partner-band__inner { grid-template-columns: 85px 1fr 150px; }
   .partner-band__orbit { width: 137px; height: 137px; }
+  .christmas-kits__copy { padding: 27px; }
+  .christmas-kits__copy h2 { font-size: clamp(40px, 5vw, 56px); }
 }
 
 @media (max-width: 720px) {
@@ -593,6 +610,15 @@ button { color: inherit; }
   .partner-band__orbit span:nth-child(1) { top: 6px; left: 18px; }
   .partner-band__orbit span:nth-child(2) { right: 1px; top: 43px; }
   .partner-band__orbit span:nth-child(3) { bottom: 4px; left: 25px; }
+  .christmas-kits { grid-template-columns: 1fr; gap: 0; margin-block: 52px 68px; padding: 9px; }
+  .christmas-kits__copy { order: 1; padding: 30px 15px 34px; }
+  .christmas-kits__copy .eyebrow { margin-bottom: 17px; }
+  .christmas-kits__copy h2 { font-size: clamp(42px, 10vw, 58px); }
+  .christmas-kits__body { margin-top: 16px; font-size: 12px; }
+  .christmas-kits__highlights { margin-block: 17px 21px; }
+  .christmas-kits__highlights li { padding-block: 9px; font-size: 13px; }
+  .christmas-kits__visual { order: 2; }
+  .christmas-kits__visual img { min-height: 0; }
   .site-footer { padding-block: 34px 18px; }
   .site-footer__top { align-items: start; padding-bottom: 26px; }
   .site-footer__top p { max-width: 245px; margin-left: 0; font-size: 14px; }

@@ -8,7 +8,7 @@ const content = {
   en: {
     announcement: 'SPECIALTY COFFEE  ·  LATIN AMERICA  ·  ASIA',
     announcementRight: 'ORIGINS TO ASIA',
-    nav: { home: 'Home', origins: 'Origins', producers: 'Producers', markets: 'Buyers', story: 'Our model', contact: 'Let’s connect' },
+    nav: { home: 'Home', origins: 'Origins', producers: 'Producers', kits: 'Christmas kits', markets: 'Buyers', story: 'Our model', contact: 'Let’s connect' },
     language: 'ES',
     hero: {
       eyebrow: 'COLOMBIA AT THE HEART OF SPECIALTY COFFEE',
@@ -28,6 +28,15 @@ const content = {
       body: 'We work exclusively with specialty coffee. SAFEENA connects coffee growers in Colombia, Indonesia and Vietnam with buyers based primarily across Asia. We begin in Colombia, building clear relationships around each producer, place and lot.',
       link: 'Meet Colombian producers',
       note: 'COLOMBIA · INDONESIA · VIETNAM → ASIA',
+    },
+    christmasKits: {
+      eyebrow: 'SAFEENA · SEASONAL GIFT',
+      title: <>This Christmas,<br />gift moments<br /><em>with origin.</em></>,
+      body: 'A holiday collection that brings Colombian specialty coffee and the stories of Antioquia’s origins to the people you care about.',
+      highlights: ['Two Antioquia origins', 'Colombian specialty coffee', 'Drip Coffee, wherever you are'],
+      cta: 'Ask about Christmas kits',
+      note: 'Contact us to confirm current kit contents and availability.',
+      imageAlt: 'SAFEENA Christmas coffee campaign with Don Carlos, Villa Martín, Drip Coffee sachets and a red-ribbon gift.',
     },
     network: {
       eyebrow: '02 / OUR NETWORK',
@@ -177,7 +186,7 @@ const content = {
   es: {
     announcement: 'CAFÉ ESPECIAL  ·  LATINOAMÉRICA  ·  ASIA',
     announcementRight: 'ORÍGENES HACIA ASIA',
-    nav: { home: 'Inicio', origins: 'Orígenes', producers: 'Productores', markets: 'Compradores', story: 'Modelo Safeena', contact: 'Conversemos' },
+    nav: { home: 'Inicio', origins: 'Orígenes', producers: 'Productores', kits: 'Kits navideños', markets: 'Compradores', story: 'Modelo Safeena', contact: 'Conversemos' },
     language: 'EN',
     hero: {
       eyebrow: 'COLOMBIA EN EL CORAZÓN DEL CAFÉ ESPECIAL',
@@ -197,6 +206,15 @@ const content = {
       body: 'Trabajamos exclusivamente con café especial. SAFEENA conecta caficultores de Colombia, Indonesia y Vietnam con compradores ubicados principalmente en Asia. Empezamos por Colombia y ponemos en primer plano a cada productor, territorio y lote.',
       link: 'Conoce a los productores colombianos',
       note: 'COLOMBIA · INDONESIA · VIETNAM → ASIA',
+    },
+    christmasKits: {
+      eyebrow: 'SAFEENA · REGALO DE TEMPORADA',
+      title: <>Esta Navidad,<br />regala momentos<br /><em>que tienen origen.</em></>,
+      body: 'Una colección para compartir café colombiano de especialidad y las historias de origen de Antioquia con quienes más quieres.',
+      highlights: ['Dos orígenes de Antioquia', 'Café colombiano de especialidad', 'Drip Coffee para preparar donde estés'],
+      cta: 'Consultar kits navideños',
+      note: 'Escríbenos para confirmar el contenido y la disponibilidad actuales.',
+      imageAlt: 'Campaña navideña SAFEENA con los cafés Don Carlos, Villa Martín, sobres de Drip Coffee y un regalo con cinta roja.',
     },
     network: {
       eyebrow: '02 / NUESTRA RED',
@@ -369,6 +387,7 @@ function SiteHeader({ language, t, menuOpen, onMenuToggle, onMenuClose, onToggle
     { to: '/', label: t.nav.home },
     { to: '/origins', label: t.nav.origins },
     { to: '/producers', label: t.nav.producers },
+    { to: '/#kits-navidenos', label: t.nav.kits },
     { to: '/markets', label: t.nav.markets },
     { to: '/about', label: t.nav.story },
   ]
@@ -976,6 +995,27 @@ function SafeenaWebsite() {
                 </div>
               </section>
             </div>
+          </div>
+        </section>
+
+        <section className="christmas-kits section-shell" id="kits-navidenos" aria-labelledby="christmas-kits-title">
+          <div className="christmas-kits__visual">
+            <img src="/images/kits-navidenos-safeena.png" alt={t.christmasKits.imageAlt} loading="lazy" decoding="async" />
+            <span className="christmas-kits__image-note">SAFEENA · COLOMBIA</span>
+          </div>
+          <div className="christmas-kits__copy">
+            <p className="eyebrow eyebrow--light"><span className="eyebrow__line" />{t.christmasKits.eyebrow}</p>
+            <h2 id="christmas-kits-title">{t.christmasKits.title}</h2>
+            <p className="christmas-kits__body">{t.christmasKits.body}</p>
+            <ul className="christmas-kits__highlights">
+              {t.christmasKits.highlights.map((highlight, index) => (
+                <li key={highlight}><span>0{index + 1}</span>{highlight}</li>
+              ))}
+            </ul>
+            <a className="button button--cream christmas-kits__cta" href={InstagramLatamLink} target="_blank" rel="noreferrer">
+              {t.christmasKits.cta}<Arrow diagonal />
+            </a>
+            <p className="christmas-kits__note">{t.christmasKits.note}</p>
           </div>
         </section>
 
