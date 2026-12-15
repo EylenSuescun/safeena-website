@@ -797,6 +797,15 @@ function SafeenaWebsite() {
     document.title = producerProfile ? `${producerProfile.supplier} · SAFEENA` : pageTitles[location.pathname] || 'SAFEENA'
   }, [language, location.pathname])
 
+  useEffect(() => {
+    if (!location.hash) return undefined
+    const anchorId = decodeURIComponent(location.hash.slice(1))
+    const frame = window.requestAnimationFrame(() => {
+      document.getElementById(anchorId)?.scrollIntoView({ behavior: 'smooth', block: 'start' })
+    })
+    return () => window.cancelAnimationFrame(frame)
+  }, [location.pathname, location.hash])
+
   const closeMenu = () => setMenuOpen(false)
   const toggleMenu = () => setMenuOpen((open) => !open)
   const toggleLanguage = () => {
