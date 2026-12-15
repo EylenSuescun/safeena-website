@@ -40,7 +40,7 @@ const content = {
       imageAlt: 'SAFEENA Christmas coffee campaign with Don Carlos, Villa Martín, Drip Coffee sachets and a red-ribbon gift.',
       catalogEyebrow: 'THE CHRISTMAS COLLECTION',
       catalogTitle: 'Choose the moment to share.',
-      catalogBody: 'Four gift options featuring Colombian specialty coffee, with suggested prices in Colombian pesos.',
+      catalogBody: 'Five gift options featuring Colombian specialty coffee, with suggested prices in Colombian pesos.',
       serviceArea: 'Orders are handled from Bogotá, Colombia. We currently ship within Colombia only.',
       priceLabel: 'SUGGESTED RETAIL PRICE',
       kitLanguagePrompt: 'ORDER VIA WHATSAPP IN',
@@ -53,6 +53,7 @@ const content = {
         { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', nameEs: 'Kit Origen', nameEn: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', price: '$52.900 COP', alt: 'Villa Martín Kit Origen with a 250 g specialty coffee bag and four Drip Coffee sachets.' },
         { id: 'navidad-aromas', image: '/images/kits-navidenos-safeena.png', name: 'Christmas with Antioquia aromas', nameEs: 'Navidad con aromas de Antioquia', nameEn: 'Christmas with Antioquia aromas', origin: 'TWO ANTIOQUIA ORIGINS', contents: 'Don Carlos coffee (250 g) · Villa Martín coffee (250 g) · 2 Villa Martín Drip Coffees · gift box and decoration', profile: 'Two specialty coffees from Antioquia, brought together in one gift.', price: '$76.900 COP', alt: 'Christmas kit featuring Don Carlos and Villa Martín coffee from two Antioquia origins, with Drip Coffee sachets and a gift box.' },
         { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Don Carlos · 500 g', nameEs: 'Kit Don Carlos · 500 g', nameEn: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: 'Don Carlos coffee (500 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', price: '$79.900 COP', alt: 'Don Carlos Christmas coffee kit with a 500 g bag and four Drip Coffee sachets.' },
+        { id: 'pequenos-placeres', image: '/images/kit-pequenos-placeres.png', name: 'Pequeños Placeres', nameEs: 'Pequeños Placeres', nameEn: 'Pequeños Placeres', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '4 Villa Martín Drip Coffees (4 × 10 g) · gift box and decoration', profile: 'Castillo · washed process · cinnamon, caramel, chocolate, blackberry and panela.', price: '$19.900 COP', alt: 'SAFEENA Pequeños Placeres kit with four Villa Martín Drip Coffee sachets, gift box and decoration.' },
       ],
     },
     network: {
@@ -235,7 +236,7 @@ const content = {
       imageAlt: 'Campaña navideña SAFEENA con los cafés Don Carlos, Villa Martín, sobres de Drip Coffee y un regalo con cinta roja.',
       catalogEyebrow: 'LA COLECCIÓN NAVIDEÑA',
       catalogTitle: 'Elige cómo compartir el origen.',
-      catalogBody: 'Cuatro opciones de regalo con café colombiano de especialidad y precios sugeridos en pesos colombianos.',
+      catalogBody: 'Cinco opciones de regalo con café colombiano de especialidad y precios sugeridos en pesos colombianos.',
       serviceArea: 'Atendemos los pedidos desde Bogotá, Colombia. Por ahora, hacemos envíos únicamente dentro del país.',
       priceLabel: 'PRECIO SUGERIDO DE VENTA',
       kitLanguagePrompt: 'PEDIR POR WHATSAPP EN',
@@ -248,6 +249,7 @@ const content = {
         { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', nameEs: 'Kit Origen', nameEn: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Café Villa Martín (250 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', price: '$52.900 COP', alt: 'Kit Origen de Villa Martín con bolsa de café especial de 250 g y cuatro sobres de Drip Coffee.' },
         { id: 'navidad-aromas', image: '/images/kits-navidenos-safeena.png', name: 'Navidad con aromas de Antioquia', nameEs: 'Navidad con aromas de Antioquia', nameEn: 'Christmas with Antioquia aromas', origin: 'DOS ORÍGENES DE ANTIOQUIA', contents: 'Café Don Carlos (250 g) · café Villa Martín (250 g) · 2 Drip Coffees Villa Martín · caja y decoración', profile: 'Dos cafés especiales de Antioquia reunidos en un mismo regalo.', price: '$76.900 COP', alt: 'Kit navideño con café Don Carlos y Villa Martín de dos orígenes antioqueños, sobres de Drip Coffee y caja de regalo.' },
         { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Kit Don Carlos · 500 g', nameEs: 'Kit Don Carlos · 500 g', nameEn: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: 'Café Don Carlos (500 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', price: '$79.900 COP', alt: 'Kit navideño Don Carlos con bolsa de 500 g y cuatro sobres de Drip Coffee.' },
+        { id: 'pequenos-placeres', image: '/images/kit-pequenos-placeres.png', name: 'Pequeños Placeres', nameEs: 'Pequeños Placeres', nameEn: 'Pequeños Placeres', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '4 Drip Coffees Villa Martín (4 × 10 g) · caja y decoración', profile: 'Castillo · proceso lavado · canela, caramelo, chocolate, mora y panela.', price: '$19.900 COP', alt: 'Kit Pequeños Placeres de SAFEENA con cuatro sobres de Drip Coffee Villa Martín, caja y decoración.' },
       ],
     },
     network: {
