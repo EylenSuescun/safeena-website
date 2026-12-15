@@ -119,7 +119,8 @@ const content = {
       profileBack: 'Back to Colombian origins',
       profileEyebrow: 'SAFEENA · PRODUCER PROFILE',
       profileRegion: 'COLOMBIA · SPECIALTY COFFEE',
-      profileStory: 'The producer and their origin',
+      profileStory: 'THE STORY BEHIND THE COFFEE',
+      profileWhy: 'WHY CHOOSE THIS ORIGIN',
       profileGallery: 'At origin',
       profileContact: 'Ask about lot availability',
       profileCupping: 'A score will be added when the lot is confirmed.',
@@ -127,7 +128,20 @@ const content = {
         {
           id: 'kafesedna', number: '01', supplier: 'Kafesedna', product: 'Don Carlos', origin: 'San Bartolo · Andes, Antioquia', altitude: '1,950 m a.s.l.', variety: 'Castillo', process: 'Washed', roast: 'Medium',
           profile: 'Cinnamon, caramel, chocolate, tangerine, molasses, blackberry, orange and panela. Juicy, spicy body, a short fruity aftertaste and lingering spice.',
-          story: 'The Don Carlos edition honors a coffee grower and the family legacy, tenacity and love for the land described on the package.',
+          storyIntro: 'A family coffee farm with more than a century of history, carried forward by a new generation and the memory of Don Carlos.',
+          storyTitle: 'A story of heritage, roots and coffee.',
+          story: [
+            "My family’s farm in San Bartolo, Andes, Antioquia, has been in our family for more than a century. I am the third generation to care for it: it belonged first to my grandfather, then my grandmother, then my father, Don Carlos. Today, I manage the part that was passed on to me. My father was born here and loved this land deeply; his connection to the farm is at the heart of this story.",
+            "For a long time, rural life was portrayed as a punishment, while progress seemed to mean leaving to study and building a future elsewhere. I studied architecture and never imagined I would work the land. The pandemic brought me back to the farm. There, I came to understand the value and effort behind coffee, as well as the history of the farm and my father’s love for the place where he was born.",
+            "When he passed away four years ago, I took responsibility for the part of the farm that came to me and began working it. Since then, this project has been about reshaping coffee farming and encouraging generational renewal. We want more young people to discover the value of coffee and everything that can be created from it.",
+            "We are renewing the coffee plots one section at a time. Our coffee plants are still young, and we grow more than seven varieties, with plans to introduce more. This work is also a commitment to conservation, reforestation, and protecting water, as we continue improving the farm and revealing its full potential.",
+            "For years, I created travel content—and I still do. Now I am also bringing that perspective to the countryside. For me, this project is a way to return to my roots and reconnect with a story that continues to grow.",
+          ],
+          reasons: [
+            'A family coffee farm with more than a century of history, now cared for by its third generation.',
+            'A washed Castillo coffee from San Bartolo, grown at 1,950 m a.s.l.',
+            'A project committed to renewing coffee plots, protecting water and encouraging generational renewal.',
+          ],
           photos: [
             { src: '/images/producers/kafesedna-landscape.jpg', alt: 'Mountain landscape among coffee plots at Kafesedna' },
             { src: '/images/producers/kafesedna-harvest.jpg', alt: 'Hand-selecting ripe coffee cherries at the farm' },
@@ -138,14 +152,43 @@ const content = {
         {
           id: 'villa-martin', number: '02', supplier: 'Villa Martín', product: 'Café cultivado a la sombra', origin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia', altitude: '1,750 m a.s.l.', variety: 'Castillo', process: 'Washed', roast: 'Not specified',
           profile: 'Chocolate, sugar cane, orange and tangerine.',
-          story: 'The package describes a shade-grown Arabica coffee from Finca La Matilde.',
+          storyIntro: 'Vanessa and Julián chose to make a life in the countryside and carry forward a family farm with a more mindful approach to coffee.',
+          storyTitle: 'A story of love, land and coffee.',
+          story: [
+            'In 2020, during the pandemic, Vanessa and Julián were living in Medellín. Lockdown and uncertainty took them to Julián’s parents’ farm in Jardín, Antioquia. Surrounded by mountains, coffee fields, plantain crops, trees, and birds, Vanessa found a sense of calm she had not felt in a long time. Seeing how the land sustained those who cared for it, she voiced what they had both begun to imagine: she wanted to live in the countryside.',
+            'Without leaving their jobs as industrial engineers, they began making that decision a reality. For about eight months, before and after work, they built their dream home with their own hands. As they learned to adapt to rural life, Julián’s father, Don Héctor, cared for the farm with tireless dedication and a deep love for the land.',
+            'Don Héctor’s sudden passing during harvest changed the family’s path. In the midst of grief and uncertainty, they chose to keep the farm and carry his legacy forward. Vanessa and Julián took over its management and cultivation, with financial support from Laura and her husband.',
+            'The scale of the challenge soon became clear: neglected coffee plots, little experience, and early mistakes showed them how much they still had to learn about the soil, coffee varieties, and cultivation. They sought guidance, attended training, and learned from every setback. They came to understand that farming also meant restoring vitality and balance to the land.',
+            'Since then, they have worked toward a more mindful farm: specialty coffee grown beneath the shade of trees, respect for biodiversity, and better conditions for the coffee pickers. They have improved parts of the farm’s infrastructure, hygiene, and drying process, and continue experimenting to discover the full potential of their coffee plants. Doña Luz and her sisters, with their experience and knowledge, are essential partners in the daily work.',
+            'Today, Vanessa and Julián balance their professional careers with life among the coffee trees. Every cup of Villa Martín tells a story of learning, resilience, and family legacy. Choosing this coffee means becoming part of a living project: a farm that evolves with every harvest and seeks to care for the land, the people who work it, and the memory of those who cultivated it before.',
+          ],
+          reasons: [
+            'Shade-grown Castillo coffee from Finca La Matilde, with a gentle washed process.',
+            'A family farm continuing Don Héctor’s legacy through Vanessa and Julián.',
+            'A thoughtful approach to biodiversity, coffee drying and better conditions for pickers.',
+          ],
           photos: [], labelImage: '/images/producers/villa-martin-label.png', labelAlt: 'Villa Martín coffee label with the printed origin and lot profile',
           score: 'Not confirmed for this lot',
         },
         {
           id: 'salinas', number: '03', supplier: 'Salinas', product: 'Coffee from Murillo', origin: 'Murillo · Tolima · near Nevado del Ruiz', altitude: 'To be confirmed', variety: 'To be confirmed', process: 'To be confirmed', roast: 'To be confirmed',
           profile: 'Lot-specific sensory notes are being gathered.',
-          story: 'Brothers Fernando and Aduar Salinas Castellanos have developed their coffee project at Finca El Limón, in Vereda Corozal, Murillo. Since 2011, they have cultivated specialty coffee in the highlands of northern Tolima, close to Nevado del Ruiz—a landscape that gives this origin a strong sense of place.',
+          storyIntro: 'Fernando and Aduar Salinas turned their family’s return to the mountains of Murillo into a coffee project shaped by persistence and new possibilities.',
+          storyTitle: 'The family that planted again.',
+          story: [
+            'Before it became a coffee shop, Café Salinas was how one family began to imagine its future again.',
+            'For years, the Salinas family made its living raising cattle and growing potatoes in the mountains of Murillo. Violence forced them to leave their land and start over. In the rural community of Corozal, they found another property: Finca El Limón. There, Fernando Alberto Salinas Castellanos and his brother Aduar also found the chance to plant again.',
+            'Around 2011, they began turning the farm into coffee fields. By 2015, they had chosen to focus on specialty coffee. They did not yet know all the intricacies of the craft. They learned one harvest at a time, observing the mountain, caring for each coffee cherry, and discovering how to express the character of their origin in the cup.',
+            'Reaching Finca El Limón means walking. Coffee sacks travel out along mountain trails on muleback. For years, the brothers have hoped for a transport cable to make that journey easier and help the farm’s harvest reach new places. That hope reflects a larger vision: opening new routes for the work of the mountain and the people who carry it forward.',
+            'In 2018, they opened Café Salinas with two tables and six chairs. What began as a small shop grew with Murillo’s tourism and became a welcoming place for cyclists, travelers, and neighbors. Each cup invites visitors to stay a little longer. Fernando brings his training in barista skills, coffee tasting, and processing; Aduar brings his background in livestock production and coffee processing. Together, they share washed, honey, and natural coffees, several brewing methods, their own chai blend, and a coffee-cherry infusion.',
+            'The quality of their work has opened new doors. In 2025, Fernando placed third in the Washed Varietal category of the Tolima Departmental Microlot Competition, and Café Salinas was among the Tolima brands at Cafés de Colombia Expo. These recognitions are part of a story built above all on persistence: two brothers turning their return to the countryside into a project of their own.',
+            'Today, every cup carries more than the flavor of Murillo’s mountains. It carries the memory of a family that had to leave, the courage of those who planted again, and the promise of all that can still grow.',
+          ],
+          reasons: [
+            'A family project rooted in Murillo, near Nevado del Ruiz, and shaped by a story of returning to the land.',
+            'Fernando and Aduar bring complementary experience in coffee production, processing, barista skills and cupping.',
+            'Fernando placed third in the Washed Varietal category of Tolima’s 2025 Departmental Microlot Competition.',
+          ],
           photos: [
             { src: '/images/producers/salinas-landscape.jpg', alt: 'Mountain landscape at Salinas in Murillo, Tolima' },
             { src: '/images/producers/salinas-drying.jpg', alt: 'Coffee drying on a raised bed at Salinas' },
@@ -315,7 +358,8 @@ const content = {
       profileBack: 'Volver a los orígenes colombianos',
       profileEyebrow: 'SAFEENA · PERFIL DE PRODUCTOR',
       profileRegion: 'COLOMBIA · CAFÉ ESPECIAL',
-      profileStory: 'El productor y su origen',
+      profileStory: 'LA HISTORIA DETRÁS DEL CAFÉ',
+      profileWhy: 'POR QUÉ ELEGIR ESTE ORIGEN',
       profileGallery: 'En el origen',
       profileContact: 'Consultar disponibilidad del lote',
       profileCupping: 'Agregaremos el puntaje cuando se confirme para el lote.',
@@ -323,7 +367,20 @@ const content = {
         {
           id: 'kafesedna', number: '01', supplier: 'Kafesedna', product: 'Don Carlos', origin: 'San Bartolo · Andes, Antioquia', altitude: '1.950 m s. n. m.', variety: 'Castillo', process: 'Lavado', roast: 'Medio',
           profile: 'Canela, caramelo, chocolate, mandarina, melaza, mora, naranja y panela. Cuerpo jugoso y especiado, residual corto y afrutado, con especias persistentes.',
-          story: 'La edición Don Carlos rinde homenaje al caficultor y a la herencia familiar, la tenacidad y el amor por la tierra que cuenta su empaque.',
+          storyIntro: 'Una finca cafetera familiar con más de un siglo de historia, cuidada hoy por una nueva generación y por la memoria de Don Carlos.',
+          storyTitle: 'Una historia de herencia, raíces y café.',
+          story: [
+            'La finca de mi familia, en San Bartolo, Andes, Antioquia, lleva más de cien años en nuestras manos. Soy la tercera generación que la cuida: primero fue de mi abuelo, luego de mi abuela, después de mi papá, Don Carlos, y hoy manejo la parte que me correspondió. Mi papá nació aquí y amó profundamente esta tierra; su vínculo con la finca está en el corazón de esta historia.',
+            'Durante mucho tiempo, el campo se presentó como un castigo, mientras el desarrollo parecía estar en irse a estudiar y construir una vida lejos. Estudié arquitectura y nunca imaginé que trabajaría la tierra. La pandemia me trajo de vuelta a la finca. Allí comprendí el valor y el esfuerzo que hay detrás del café, y también la historia y el amor de mi papá por el lugar donde nació.',
+            'Cuando él falleció, hace cuatro años, asumí la parte de la finca que me correspondía y empecé a trabajarla. Desde entonces, este proyecto busca transformar la caficultura y promover el relevo generacional: queremos que más jóvenes descubran el valor del café y todo lo que se puede crear a partir de él.',
+            'La renovación de los cafetales avanza por lotes. Hoy trabajamos con cafetos jóvenes y más de siete variedades, y queremos seguir ampliando esa diversidad. Este camino también es un compromiso con la conservación, la reforestación y el cuidado del agua, mientras mejoramos la finca y mostramos todo su potencial.',
+            'Durante años creé contenido de viajes —y todavía lo hago—, pero ahora también llevo esa mirada al campo. Para mí, este proyecto ha sido una forma de volver a mis raíces y reconectar con una historia que sigue creciendo.',
+          ],
+          reasons: [
+            'Más de cien años de historia familiar, cuidada hoy por la tercera generación.',
+            'Café Castillo lavado de San Bartolo, cultivado a 1.950 m s. n. m.',
+            'Un proyecto comprometido con renovar cafetales, cuidar el agua y promover el relevo generacional.',
+          ],
           photos: [
             { src: '/images/producers/kafesedna-landscape.jpg', alt: 'Montañas entre cafetales de Kafesedna' },
             { src: '/images/producers/kafesedna-harvest.jpg', alt: 'Selección manual de cerezas maduras en la finca' },
@@ -334,14 +391,43 @@ const content = {
         {
           id: 'villa-martin', number: '02', supplier: 'Villa Martín', product: 'Café cultivado a la sombra', origin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia', altitude: '1.750 m s. n. m.', variety: 'Castillo', process: 'Lavado', roast: 'No especificado',
           profile: 'Chocolate, caña de azúcar, naranja y mandarina.',
-          story: 'El empaque describe un café arábica cultivado a la sombra en la Finca La Matilde.',
+          storyIntro: 'Vanessa y Julián eligieron construir una vida en el campo y continuar una finca familiar con una mirada más consciente sobre el café.',
+          storyTitle: 'Una historia de amor, tierra y café.',
+          story: [
+            'En 2020, en plena pandemia, Vanessa y Julián vivían en Medellín. El encierro y la incertidumbre los llevaron a la finca de los padres de Julián, en Jardín, Antioquia. Entre montañas, cafetales, cultivos de plátano, árboles y aves, Vanessa encontró una calma que hacía tiempo no sentía. Al ver cómo la tierra sostenía a quienes la cuidaban, expresó lo que ambos comenzaban a imaginar: quería vivir en el campo.',
+            'Sin dejar sus trabajos como ingenieros industriales, empezaron a hacer realidad esa decisión. Durante unos ocho meses, antes y después de la jornada laboral, construyeron con sus propias manos la casa que soñaban. Mientras aprendían a vivir en el campo, don Héctor, padre de Julián, cuidaba la finca con una rutina incansable y un profundo cariño por la tierra.',
+            'La muerte inesperada de don Héctor, en plena época de cosecha, cambió el rumbo de la familia. En medio del duelo y la incertidumbre, decidieron conservar la finca y mantener vivo su legado. Vanessa y Julián asumieron la administración y el cultivo, con el apoyo económico de Laura y su esposo.',
+            'El reto pronto mostró su magnitud: cafetales deteriorados, poca experiencia y errores que les enseñaron cuánto debían aprender sobre el suelo, las variedades y el cuidado del café. Buscaron orientación, se capacitaron y aprendieron de cada tropiezo. Comprendieron que cultivar también significaba devolverle vitalidad y equilibrio a la tierra.',
+            'Desde entonces, trabajan por una finca más consciente: café de especialidad cultivado bajo la sombra de los árboles, respeto por la biodiversidad y mejores condiciones para las personas recolectoras. Renovaron parte de la infraestructura, mejoraron la higiene y el secado, y continúan experimentando para descubrir el potencial de sus cafetales. Doña Luz y sus hermanas, con su experiencia y sus saberes, son un apoyo esencial en las labores del día a día.',
+            'Hoy, Vanessa y Julián combinan sus profesiones con la vida entre los cafetos. Cada taza de Villa Martín cuenta una historia de aprendizaje, resiliencia y legado familiar. Elegir este café es acompañar un proyecto vivo: una finca que evoluciona con cada cosecha y busca cuidar la tierra, a quienes la trabajan y la memoria de quienes la cultivaron antes.',
+          ],
+          reasons: [
+            'Café Castillo lavado cultivado a la sombra en la Finca La Matilde.',
+            'Una finca familiar que conserva el legado de don Héctor con Vanessa y Julián al frente.',
+            'Un trabajo consciente por la biodiversidad, el secado del café y mejores condiciones para quienes recolectan.',
+          ],
           photos: [], labelImage: '/images/producers/villa-martin-label.png', labelAlt: 'Etiqueta de Villa Martín con el origen y el perfil del lote impresos',
           score: 'No confirmado para este lote',
         },
         {
           id: 'salinas', number: '03', supplier: 'Salinas', product: 'Café de Murillo', origin: 'Murillo · Tolima · cerca del Nevado del Ruiz', altitude: 'Por confirmar', variety: 'Por confirmar', process: 'Por confirmar', roast: 'Por confirmar',
           profile: 'Perfil sensorial por recopilar para el lote.',
-          story: 'Los hermanos Fernando y Aduar Salinas Castellanos han desarrollado su proyecto cafetero en la finca El Limón, vereda Corozal, Murillo. Desde 2011 cultivan café especial en las montañas del norte del Tolima, cerca del Nevado del Ruiz. Su historia está arraigada en la agricultura familiar y en el paisaje de alta montaña de este origen.',
+          storyIntro: 'Fernando y Aduar Salinas transformaron el regreso de su familia a las montañas de Murillo en un proyecto cafetero marcado por la constancia y las nuevas posibilidades.',
+          storyTitle: 'La familia que volvió a sembrar.',
+          story: [
+            'Antes de convertirse en una tienda de café, Café Salinas fue la manera en que una familia volvió a imaginar su futuro.',
+            'Durante años, la familia Salinas vivió de la ganadería y del cultivo de papa en las montañas de Murillo. La violencia los obligó a dejar su tierra y empezar de nuevo. En la vereda Corozal encontraron otro predio: Finca El Limón. Allí, Fernando Alberto Salinas Castellanos y su hermano Aduar encontraron también la posibilidad de volver a sembrar.',
+            'Hacia 2011 comenzaron a transformar la finca en cafetal y, para 2015, decidieron apostar por los cafés especiales. No conocían todavía todos los secretos de ese oficio. Los fueron aprendiendo cosecha tras cosecha, observando la montaña, cuidando cada fruto y descubriendo cómo expresar en una taza el carácter de su origen.',
+            'Llegar a Finca El Limón requiere caminar. Los costales de café salen por senderos de montaña, a lomo de mula. Desde hace años, los hermanos sueñan con un cable de transporte que alivie ese camino y ayude a que el fruto de la finca llegue más lejos. En ese anhelo también se reconoce su visión: que el trabajo de la montaña encuentre nuevas rutas y nuevos encuentros.',
+            'En 2018 abrieron Café Salinas con dos mesas y seis sillas. Lo que comenzó pequeño fue creciendo junto al turismo de Murillo hasta convertirse en un lugar para recibir a ciclistas, viajeros y vecinos. Allí, cada café invita a quedarse un poco más. Fernando aporta su formación en barismo, catación y procesamiento; Aduar, su experiencia en producción pecuaria y procesamiento de café. Juntos comparten granos lavados, enmielados y naturales, distintos métodos de preparación, una fórmula propia de té chai y una infusión de cereza de café.',
+            'La calidad de su trabajo también ha ido abriendo puertas. En 2025, Fernando obtuvo el tercer lugar en la categoría Varietal Lavado del Concurso Departamental de Microlotes del Tolima, y Café Salinas estuvo entre las marcas tolimenses presentes en Cafés de Colombia Expo. Son reconocimientos que acompañan una historia hecha, sobre todo, de constancia: la de dos hermanos que convirtieron el regreso al campo en un proyecto propio.',
+            'Hoy, cada taza lleva algo más que el sabor de las montañas de Murillo. Lleva la memoria de una familia que tuvo que partir, el valor de quienes volvieron a sembrar y la esperanza de todo lo que todavía puede crecer.',
+          ],
+          reasons: [
+            'Un proyecto familiar arraigado en Murillo, cerca del Nevado del Ruiz, que nació de volver a sembrar.',
+            'Fernando y Aduar reúnen experiencia complementaria en producción, procesamiento, barismo y catación.',
+            'En 2025, Fernando obtuvo el tercer lugar en Varietal Lavado del Concurso Departamental de Microlotes del Tolima.',
+          ],
           photos: [
             { src: '/images/producers/salinas-landscape.jpg', alt: 'Paisaje de montaña de Salinas en Murillo, Tolima' },
             { src: '/images/producers/salinas-drying.jpg', alt: 'Café en secado sobre una cama elevada en Salinas' },
@@ -526,8 +612,26 @@ function ProducerMiniPage({ profile, language, t, menuOpen, onMenuToggle, onMenu
             <p className="eyebrow"><span className="eyebrow__line" />{t.network.profileRegion}</p>
             <h1 id="producer-title">{profile.supplier}</h1>
             <p className="producer-page__product">{profile.product}</p>
-            <p className="producer-page__story">{profile.story}</p>
+            <p className="producer-page__story">{profile.storyIntro}</p>
             <p className="producer-page__lot"><span>{language === 'en' ? 'LOT ORIGIN' : 'ORIGEN DEL LOTE'}</span>{profile.origin}</p>
+          </div>
+        </section>
+
+        <section className="producer-page__story-section" aria-labelledby="producer-story-title">
+          <div className="producer-page__section-heading">
+            <p className="eyebrow"><span className="eyebrow__line" />{t.network.profileStory}</p>
+            <h2 id="producer-story-title">{profile.storyTitle}</h2>
+          </div>
+          <div className="producer-page__story-grid">
+            <div className="producer-page__story-copy">
+              {profile.story.map((paragraph, index) => <p key={index}>{paragraph}</p>)}
+            </div>
+            <aside className="producer-page__reasons">
+              <p className="eyebrow eyebrow--light"><span className="eyebrow__line" />{t.network.profileWhy}</p>
+              <ul>
+                {profile.reasons.map((reason, index) => <li key={reason}><span>0{index + 1}</span>{reason}</li>)}
+              </ul>
+            </aside>
           </div>
         </section>
 
