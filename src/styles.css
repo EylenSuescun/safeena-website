@@ -419,6 +419,25 @@ button { color: inherit; }
 .christmas-kits__cta { width: max-content; max-width: 100%; }
 .christmas-kits__note { margin: 12px 0 0; color: rgba(250,247,239,.62); font-size: 9px; line-height: 1.6; }
 
+.kit-catalog { margin-block: 26px 100px; }
+.kit-catalog__heading { display: grid; grid-template-columns: minmax(0, 1fr) minmax(220px, .45fr); gap: 48px; align-items: end; }
+.kit-catalog__heading h2 { max-width: 660px; margin: 0; color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: clamp(40px, 5vw, 64px); font-weight: 400; letter-spacing: -.055em; line-height: 1.02; }
+.kit-catalog__heading > p { max-width: 330px; margin: 0 0 5px; color: #74776d; font-size: 12px; line-height: 1.8; }
+.kit-catalog__grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 14px; margin-top: 35px; }
+.kit-card { min-width: 0; border: 1px solid var(--line); background: rgba(255,255,255,.34); }
+.kit-card__visual { position: relative; overflow: hidden; aspect-ratio: 8 / 9; background: #21180f; }
+.kit-card__visual img { display: block; width: 100%; height: 100%; object-fit: contain; transition: transform .45s ease; }
+.kit-card:hover .kit-card__visual img { transform: scale(1.025); }
+.kit-card__number { position: absolute; top: 12px; right: 12px; display: grid; width: 31px; height: 31px; place-items: center; border: 1px solid rgba(255,255,255,.7); color: white; background: rgba(24,37,29,.42); font-size: 8px; font-weight: 700; letter-spacing: .1em; }
+.kit-card__copy { display: flex; flex-direction: column; min-height: 248px; padding: 18px 17px 16px; }
+.kit-card__origin { margin: 0 0 9px; color: var(--red); font-size: 7px; font-weight: 750; letter-spacing: .13em; line-height: 1.5; }
+.kit-card__copy h3 { margin: 0; color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: clamp(20px, 2vw, 25px); font-weight: 400; letter-spacing: -.035em; line-height: 1.12; }
+.kit-card__contents { margin: 12px 0 0; color: #4e584f; font-size: 10px; line-height: 1.65; }
+.kit-card__profile { margin: 13px 0 0; padding-top: 11px; border-top: 1px solid var(--line); color: #74776d; font-size: 9px; line-height: 1.65; }
+.kit-card__link { display: inline-flex; align-items: center; gap: 8px; width: fit-content; margin-top: auto; padding-top: 18px; color: var(--red); font-size: 8px; font-weight: 750; letter-spacing: .05em; }
+.kit-card__link .arrow { transition: transform .2s ease; }
+.kit-card__link:hover .arrow { transform: translate(2px, -2px); }
+
 .partner-band { position: relative; overflow: hidden; color: var(--paper-light); background: var(--red); }
 .partner-band::before { content: ""; position: absolute; inset: 0; opacity: .15; background-image: radial-gradient(rgba(255,255,255,.85) .55px, transparent .55px); background-size: 6px 6px; mask-image: linear-gradient(90deg, transparent, #000 80%); }
 .partner-band__inner { position: relative; display: grid; grid-template-columns: 130px minmax(0, 1fr) 210px; gap: 18px; align-items: center; min-height: 390px; padding-block: 74px; }
@@ -485,6 +504,9 @@ button { color: inherit; }
   .partner-band__orbit { width: 137px; height: 137px; }
   .christmas-kits__copy { padding: 27px; }
   .christmas-kits__copy h2 { font-size: clamp(40px, 5vw, 56px); }
+  .kit-catalog__grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+  .kit-card__copy { min-height: 240px; padding: 16px 14px; }
+  .kit-catalog__heading { gap: 28px; }
 }
 
 @media (max-width: 720px) {
@@ -619,6 +641,14 @@ button { color: inherit; }
   .christmas-kits__highlights li { padding-block: 9px; font-size: 13px; }
   .christmas-kits__visual { order: 2; }
   .christmas-kits__visual img { min-height: 0; }
+  .kit-catalog { margin-block: 20px 70px; }
+  .kit-catalog__heading { grid-template-columns: 1fr; gap: 16px; }
+  .kit-catalog__heading h2 { font-size: clamp(40px, 10vw, 56px); }
+  .kit-catalog__grid { grid-template-columns: 1fr; gap: 15px; margin-top: 25px; }
+  .kit-card__visual { aspect-ratio: 1 / 1; }
+  .kit-card__copy { min-height: 0; padding: 19px 17px; }
+  .kit-card__copy h3 { font-size: 24px; }
+  .kit-card__link { margin-top: 0; }
   .site-footer { padding-block: 34px 18px; }
   .site-footer__top { align-items: start; padding-bottom: 26px; }
   .site-footer__top p { max-width: 245px; margin-left: 0; font-size: 14px; }

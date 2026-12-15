@@ -37,6 +37,16 @@ const content = {
       cta: 'Ask about Christmas kits',
       note: 'Contact us to confirm current kit contents and availability.',
       imageAlt: 'SAFEENA Christmas coffee campaign with Don Carlos, Villa Martín, Drip Coffee sachets and a red-ribbon gift.',
+      catalogEyebrow: 'THE CHRISTMAS COLLECTION',
+      catalogTitle: 'Choose the moment to share.',
+      catalogBody: 'Four gift options featuring Colombian specialty coffee. Ask us about current prices and availability.',
+      kitCta: 'Ask price & availability',
+      kits: [
+        { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 Don Carlos coffee (500 g) + 4 Drip Coffees (4 × 10 g)', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', alt: 'Don Carlos Christmas coffee kit with a 500 g bag and four Drip Coffee sachets.' },
+        { id: 'don-carlos-454g', image: '/images/kit-don-carlos-454g.png', name: 'Don Carlos · 1 lb', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 Don Carlos coffee (454 g / 1 lb) + 4 Drip Coffees (4 × 10 g)', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', alt: 'Don Carlos Christmas coffee kit with a 454 g, one-pound bag and four Drip Coffee sachets.' },
+        { id: 'experiencia', image: '/images/kit-experiencia-villa-martin.png', name: 'Kit Experiencia', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '1 specialty coffee (250 g) + 1 French press (350 ml) + 2 Drip Coffees (2 × 10 g)', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', alt: 'Villa Martín Kit Experiencia with specialty coffee, a French press and two Drip Coffee sachets.' },
+        { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '1 specialty coffee (250 g) + 4 Drip Coffees (4 × 10 g)', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', alt: 'Villa Martín Kit Origen with a 250 g specialty coffee bag and four Drip Coffee sachets.' },
+      ],
     },
     network: {
       eyebrow: '02 / OUR NETWORK',
@@ -215,6 +225,16 @@ const content = {
       cta: 'Consultar kits navideños',
       note: 'Escríbenos para confirmar el contenido y la disponibilidad actuales.',
       imageAlt: 'Campaña navideña SAFEENA con los cafés Don Carlos, Villa Martín, sobres de Drip Coffee y un regalo con cinta roja.',
+      catalogEyebrow: 'LA COLECCIÓN NAVIDEÑA',
+      catalogTitle: 'Elige cómo compartir el origen.',
+      catalogBody: 'Cuatro opciones de regalo con café colombiano de especialidad. Consúltanos los precios y la disponibilidad actuales.',
+      kitCta: 'Consultar precio y disponibilidad',
+      kits: [
+        { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 café Don Carlos (500 g) + 4 Drip Coffees (4 × 10 g)', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', alt: 'Kit navideño Don Carlos con bolsa de 500 g y cuatro sobres de Drip Coffee.' },
+        { id: 'don-carlos-454g', image: '/images/kit-don-carlos-454g.png', name: 'Don Carlos · 1 lb', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: '1 café Don Carlos (454 g / 1 lb) + 4 Drip Coffees (4 × 10 g)', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', alt: 'Kit navideño Don Carlos con bolsa de 454 g, una libra, y cuatro sobres de Drip Coffee.' },
+        { id: 'experiencia', image: '/images/kit-experiencia-villa-martin.png', name: 'Kit Experiencia', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '1 café especial (250 g) + 1 prensa francesa (350 ml) + 2 Drip Coffees (2 × 10 g)', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', alt: 'Kit Experiencia de Villa Martín con café especial, prensa francesa y dos sobres de Drip Coffee.' },
+        { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '1 café especial (250 g) + 4 Drip Coffees (4 × 10 g)', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', alt: 'Kit Origen de Villa Martín con bolsa de café especial de 250 g y cuatro sobres de Drip Coffee.' },
+      ],
     },
     network: {
       eyebrow: '02 / NUESTRA RED',
@@ -1025,6 +1045,33 @@ function SafeenaWebsite() {
               {t.christmasKits.cta}<Arrow diagonal />
             </a>
             <p className="christmas-kits__note">{t.christmasKits.note}</p>
+          </div>
+        </section>
+
+        <section className="kit-catalog section-shell" aria-labelledby="kit-catalog-title">
+          <div className="kit-catalog__heading">
+            <div>
+              <p className="eyebrow"><span className="eyebrow__line" />{t.christmasKits.catalogEyebrow}</p>
+              <h2 id="kit-catalog-title">{t.christmasKits.catalogTitle}</h2>
+            </div>
+            <p>{t.christmasKits.catalogBody}</p>
+          </div>
+          <div className="kit-catalog__grid">
+            {t.christmasKits.kits.map((kit, index) => (
+              <article className="kit-card" key={kit.id}>
+                <div className="kit-card__visual">
+                  <img src={kit.image} alt={kit.alt} loading="lazy" decoding="async" />
+                  <span className="kit-card__number">0{index + 1}</span>
+                </div>
+                <div className="kit-card__copy">
+                  <p className="kit-card__origin">{kit.origin}</p>
+                  <h3>{kit.name}</h3>
+                  <p className="kit-card__contents">{kit.contents}</p>
+                  <p className="kit-card__profile">{kit.profile}</p>
+                  <a className="kit-card__link" href={InstagramLatamLink} target="_blank" rel="noreferrer">{t.christmasKits.kitCta}<Arrow diagonal /></a>
+                </div>
+              </article>
+            ))}
           </div>
         </section>
 
