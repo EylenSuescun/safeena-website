@@ -34,15 +34,20 @@ const content = {
       title: <>This Christmas,<br />gift moments<br /><em>with origin.</em></>,
       body: 'A holiday collection that brings Colombian specialty coffee and the stories of Antioquia’s origins to the people you care about.',
       highlights: ['Two Antioquia origins', 'Colombian specialty coffee', 'Drip Coffee, wherever you are'],
-      cta: 'Ask prices on WhatsApp',
-      note: 'See the suggested prices below. Message us on WhatsApp to place an order.',
+      cta: 'Discover our kits',
+      note: 'Choose a kit below and place your order by WhatsApp in English or Spanish.',
+      discover: 'Discover our Christmas kits',
       imageAlt: 'SAFEENA Christmas coffee campaign with Don Carlos, Villa Martín, Drip Coffee sachets and a red-ribbon gift.',
       catalogEyebrow: 'THE CHRISTMAS COLLECTION',
       catalogTitle: 'Choose the moment to share.',
       catalogBody: 'Four gift options featuring Colombian specialty coffee, with suggested prices in Colombian pesos.',
       serviceArea: 'Orders are handled from Bogotá, Colombia. We currently ship within Colombia only.',
       priceLabel: 'SUGGESTED RETAIL PRICE',
-      kitCta: 'Order on WhatsApp',
+      kitLanguagePrompt: 'ORDER VIA WHATSAPP IN',
+      kitLanguageSpanish: 'Español',
+      kitLanguageEnglish: 'English',
+      orderInSpanish: 'Order this kit on WhatsApp in Spanish',
+      orderInEnglish: 'Order this kit on WhatsApp in English',
       kits: [
         { id: 'experiencia', image: '/images/kit-experiencia-villa-martin.png', name: 'Kit Experiencia', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · French press (350 ml) · 2 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', price: '$89.900 COP', alt: 'Villa Martín Kit Experiencia with specialty coffee, a French press and two Drip Coffee sachets.' },
         { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', price: '$52.900 COP', alt: 'Villa Martín Kit Origen with a 250 g specialty coffee bag and four Drip Coffee sachets.' },
@@ -224,15 +229,20 @@ const content = {
       title: <>Esta Navidad,<br />regala momentos<br /><em>que tienen origen.</em></>,
       body: 'Una colección para compartir café colombiano de especialidad y las historias de origen de Antioquia con quienes más quieres.',
       highlights: ['Dos orígenes de Antioquia', 'Café colombiano de especialidad', 'Drip Coffee para preparar donde estés'],
-      cta: 'Consultar precios por WhatsApp',
-      note: 'Consulta los precios sugeridos abajo y escríbenos por WhatsApp para hacer tu pedido.',
+      cta: 'Descubre nuestros kits',
+      note: 'Elige un kit y haz tu pedido por WhatsApp en español o en inglés.',
+      discover: 'Descubre nuestros kits navideños',
       imageAlt: 'Campaña navideña SAFEENA con los cafés Don Carlos, Villa Martín, sobres de Drip Coffee y un regalo con cinta roja.',
       catalogEyebrow: 'LA COLECCIÓN NAVIDEÑA',
       catalogTitle: 'Elige cómo compartir el origen.',
       catalogBody: 'Cuatro opciones de regalo con café colombiano de especialidad y precios sugeridos en pesos colombianos.',
       serviceArea: 'Atendemos los pedidos desde Bogotá, Colombia. Por ahora, hacemos envíos únicamente dentro del país.',
       priceLabel: 'PRECIO SUGERIDO DE VENTA',
-      kitCta: 'Pedir por WhatsApp',
+      kitLanguagePrompt: 'PEDIR POR WHATSAPP EN',
+      kitLanguageSpanish: 'Español',
+      kitLanguageEnglish: 'English',
+      orderInSpanish: 'Pedir este kit por WhatsApp en español',
+      orderInEnglish: 'Pedir este kit por WhatsApp en inglés',
       kits: [
         { id: 'experiencia', image: '/images/kit-experiencia-villa-martin.png', name: 'Kit Experiencia', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Café Villa Martín (250 g) · prensa francesa (350 ml) · 2 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', price: '$89.900 COP', alt: 'Kit Experiencia de Villa Martín con café especial, prensa francesa y dos sobres de Drip Coffee.' },
         { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Café Villa Martín (250 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', price: '$52.900 COP', alt: 'Kit Origen de Villa Martín con bolsa de café especial de 250 g y cuatro sobres de Drip Coffee.' },
@@ -391,12 +401,8 @@ const InstagramAsiaLink = 'https://www.instagram.com/safeena.coffee/'
 const InstagramLatamLink = 'https://www.instagram.com/safeena_coffeelatam/'
 const WhatsAppKitsLink = (kitName, language) => {
   const message = language === 'es'
-    ? kitName
-      ? `Hola SAFEENA, me interesa ${kitName}. ¿Me compartes el precio, la disponibilidad y cómo hacer el pedido?`
-      : 'Hola SAFEENA, quisiera consultar los precios y la disponibilidad de los kits navideños.'
-    : kitName
-      ? `Hello SAFEENA, I’m interested in ${kitName}. Please share its price, availability and how to order.`
-      : 'Hello SAFEENA, please share the prices and availability of your Christmas kits.'
+    ? `Hola SAFEENA, quiero pedir el ${kitName}. Prefiero recibir la atención en español. Por favor, indíquenme cómo continuar.`
+    : `Hello SAFEENA, I would like to order ${kitName}. Please assist me in English and let me know how to proceed.`
   return `https://wa.me/573197145828?text=${encodeURIComponent(message)}`
 }
 
@@ -1043,8 +1049,10 @@ function SafeenaWebsite() {
 
         <section className="christmas-kits section-shell" id="kits-navidenos" aria-labelledby="christmas-kits-title">
           <div className="christmas-kits__visual">
-            <img src="/images/kits-navidenos-safeena.png" alt={t.christmasKits.imageAlt} loading="lazy" decoding="async" />
-            <span className="christmas-kits__image-note">SAFEENA · COLOMBIA</span>
+            <a className="christmas-kits__visual-link" href="#kits-disponibles" aria-label={t.christmasKits.discover}>
+              <img src="/images/kits-navidenos-safeena.png" alt={t.christmasKits.imageAlt} loading="lazy" decoding="async" />
+              <span className="christmas-kits__image-note">SAFEENA · COLOMBIA</span>
+            </a>
           </div>
           <div className="christmas-kits__copy">
             <p className="eyebrow eyebrow--light"><span className="eyebrow__line" />{t.christmasKits.eyebrow}</p>
@@ -1055,14 +1063,14 @@ function SafeenaWebsite() {
                 <li key={highlight}><span>0{index + 1}</span>{highlight}</li>
               ))}
             </ul>
-            <a className="button button--cream christmas-kits__cta" href={WhatsAppKitsLink(null, language)} target="_blank" rel="noreferrer">
-              {t.christmasKits.cta}<Arrow diagonal />
+            <a className="button button--cream christmas-kits__cta" href="#kits-disponibles">
+              {t.christmasKits.cta}<Arrow />
             </a>
             <p className="christmas-kits__note">{t.christmasKits.note}</p>
           </div>
         </section>
 
-        <section className="kit-catalog section-shell" aria-labelledby="kit-catalog-title">
+        <section className="kit-catalog section-shell" id="kits-disponibles" aria-labelledby="kit-catalog-title">
           <div className="kit-catalog__heading">
             <div>
               <p className="eyebrow"><span className="eyebrow__line" />{t.christmasKits.catalogEyebrow}</p>
@@ -1084,7 +1092,13 @@ function SafeenaWebsite() {
                   <p className="kit-card__contents">{kit.contents}</p>
                   <p className="kit-card__profile">{kit.profile}</p>
                   <p className="kit-card__price"><span>{t.christmasKits.priceLabel}</span><strong>{kit.price}</strong></p>
-                  <a className="kit-card__link" href={WhatsAppKitsLink(kit.name, language)} target="_blank" rel="noreferrer">{t.christmasKits.kitCta}<Arrow diagonal /></a>
+                  <div className="kit-card__actions">
+                    <span className="kit-card__actions-prompt">{t.christmasKits.kitLanguagePrompt}</span>
+                    <div className="kit-card__language-links">
+                      <a href={WhatsAppKitsLink(kit.name, 'es')} target="_blank" rel="noreferrer" aria-label={`${t.christmasKits.orderInSpanish}: ${kit.name}`}>{t.christmasKits.kitLanguageSpanish}<Arrow diagonal /></a>
+                      <a href={WhatsAppKitsLink(kit.name, 'en')} target="_blank" rel="noreferrer" aria-label={`${t.christmasKits.orderInEnglish}: ${kit.name}`}>{t.christmasKits.kitLanguageEnglish}<Arrow diagonal /></a>
+                    </div>
+                  </div>
                 </div>
               </article>
             ))}

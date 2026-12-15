@@ -406,7 +406,11 @@ button { color: inherit; }
 
 .christmas-kits { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, .95fr); align-items: stretch; gap: 0; margin-block: 64px 100px; padding: 13px; color: var(--paper-light); background: #193b30; }
 .christmas-kits__visual { position: relative; min-width: 0; overflow: hidden; background: #271c12; }
+.christmas-kits__visual-link { position: relative; display: block; width: 100%; height: 100%; color: inherit; }
 .christmas-kits__visual img { display: block; width: 100%; height: 100%; min-height: 100%; aspect-ratio: 1 / 1; object-fit: cover; }
+.christmas-kits__visual-link img { transition: filter .25s ease; }
+.christmas-kits__visual-link:hover img { filter: brightness(.92); }
+.christmas-kits__visual-link:focus-visible { outline: 2px solid #f07958; outline-offset: -4px; }
 .christmas-kits__image-note { position: absolute; right: 15px; bottom: 15px; padding: 8px 10px; border: 1px solid rgba(255,255,255,.58); color: white; background: rgba(23,42,31,.45); font-size: 7px; font-weight: 750; letter-spacing: .15em; }
 .christmas-kits__copy { display: flex; flex-direction: column; justify-content: center; padding: clamp(28px, 5vw, 72px); }
 .christmas-kits__copy .eyebrow { color: #e6bd81; }
@@ -439,9 +443,12 @@ button { color: inherit; }
 .kit-card__price { display: flex; flex-direction: column; gap: 5px; margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); }
 .kit-card__price span { color: #777b70; font-size: 7px; font-weight: 750; letter-spacing: .11em; }
 .kit-card__price strong { color: var(--forest); font-family: Georgia, "Times New Roman", serif; font-size: 26px; font-weight: 400; letter-spacing: -.04em; line-height: 1; }
-.kit-card__link { display: inline-flex; align-items: center; gap: 8px; width: fit-content; margin-top: auto; padding-top: 18px; color: var(--red); font-size: 8px; font-weight: 750; letter-spacing: .05em; }
-.kit-card__link .arrow { transition: transform .2s ease; }
-.kit-card__link:hover .arrow { transform: translate(2px, -2px); }
+.kit-card__actions { margin-top: auto; padding-top: 16px; }
+.kit-card__actions-prompt { display: block; margin-bottom: 8px; color: #777b70; font-size: 7px; font-weight: 750; letter-spacing: .1em; }
+.kit-card__language-links { display: flex; flex-wrap: wrap; gap: 7px; }
+.kit-card__language-links a { display: inline-flex; align-items: center; gap: 7px; min-height: 34px; padding: 7px 10px; border: 1px solid rgba(36,49,42,.23); color: var(--forest); font-size: 9px; font-weight: 700; transition: color .2s ease, background .2s ease, border-color .2s ease; }
+.kit-card__language-links a:hover { border-color: var(--forest); color: var(--paper-light); background: var(--forest); }
+.kit-card__language-links a:focus-visible { outline: 2px solid var(--red); outline-offset: 3px; }
 
 .partner-band { position: relative; overflow: hidden; color: var(--paper-light); background: var(--red); }
 .partner-band::before { content: ""; position: absolute; inset: 0; opacity: .15; background-image: radial-gradient(rgba(255,255,255,.85) .55px, transparent .55px); background-size: 6px 6px; mask-image: linear-gradient(90deg, transparent, #000 80%); }
@@ -654,7 +661,6 @@ button { color: inherit; }
   .kit-card__visual { aspect-ratio: 1 / 1; }
   .kit-card__copy { min-height: 0; padding: 19px 17px; }
   .kit-card__copy h3 { font-size: 24px; }
-  .kit-card__link { margin-top: 0; }
   .site-footer { padding-block: 34px 18px; }
   .site-footer__top { align-items: start; padding-bottom: 26px; }
   .site-footer__top p { max-width: 245px; margin-left: 0; font-size: 14px; }
