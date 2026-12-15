@@ -32,26 +32,12 @@ const content = {
     christmasKits: {
       eyebrow: 'SAFEENA · SEASONAL GIFT',
       title: <>This Christmas,<br />gift moments<br /><em>with origin.</em></>,
-      campaignLine: 'There are gifts you open, and others that become unforgettable moments.',
-      body: 'More than a coffee gift: a little piece of Colombia, chosen with care and connected to the people and places behind every cup.',
-      highlights: ['Don Carlos · family and coffee legacy', 'Villa Martín · shade-grown in Jardín', 'Drips · little moments, made simple'],
-      dedicationLabel: 'A NOTE FROM SAFEENA',
-      dedication: 'We prepared this gift thinking of those small moments that make life special. We hope you enjoy every cup as much as we enjoyed bringing it to you.',
-      storiesTitle: 'Every coffee carries a story.',
-      stories: [
-        { title: 'Don Carlos', text: 'A family legacy rooted in the coffee tradition of the Colombian Andes.' },
-        { title: 'Villa Martín', text: 'Shade-grown coffee, nature and the mountain origin of Jardín, Antioquia.' },
-        { title: 'Drip Coffee', text: 'A good cup, ready for the small moments you want to make your own.' },
-      ],
-      includedCard: 'Every kit includes a SAFEENA origin card with the coffee story, sensory profile and dedication.',
-      originCardLabel: 'YOUR ORIGIN CARD',
-      originLabel: 'ORIGIN',
-      sensoryLabel: 'SENSORY PROFILE',
+      body: 'A holiday collection that brings Colombian specialty coffee and the stories of Antioquia’s origins to the people you care about.',
+      highlights: ['Two Antioquia origins', 'Colombian specialty coffee', 'Drip Coffee, wherever you are'],
       cta: 'Discover our kits',
       note: 'Choose a kit below and place your order by WhatsApp in English or Spanish.',
       discover: 'Discover our Christmas kits',
-      imageAlt: 'Original Villa Martín 250 g specialty coffee package, photographed at origin.',
-      imageCaption: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA',
+      imageAlt: 'SAFEENA Christmas coffee campaign with Don Carlos, Villa Martín, Drip Coffee sachets and a red-ribbon gift.',
       catalogEyebrow: 'THE CHRISTMAS COLLECTION',
       catalogTitle: 'Choose the moment to share.',
       catalogBody: 'Five gift options featuring Colombian specialty coffee, with suggested prices in Colombian pesos.',
@@ -63,11 +49,11 @@ const content = {
       orderInSpanish: 'Order this kit on WhatsApp in Spanish',
       orderInEnglish: 'Order this kit on WhatsApp in English',
       kits: [
-        { id: 'experiencia', images: [{ src: '/images/christmas-originals/villa-martin-250g-real.jpg', alt: 'Original 250 g Villa Martín coffee package' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'The four original Villa Martín Drip Coffee designs' }], name: 'Kit Experience', nameEs: 'Kit Experiencia', nameEn: 'Kit Experience', origin: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · French press (350 ml) · 2 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', concept: 'A ritual to share.', story: 'A slow coffee ritual, bringing the care of a mountain origin to the table.', cardOrigin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia · 1,750 m a.s.l.', cardProfile: 'Castillo · washed · chocolate, panela, orange and mandarin.', price: '$89.900 COP' },
-        { id: 'origen', images: [{ src: '/images/christmas-originals/villa-martin-250g-real.jpg', alt: 'Original Villa Martín specialty coffee package from Jardín' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'The four original Villa Martín Drip Coffee designs' }], name: 'Kit Origen', nameEs: 'Kit Origen', nameEn: 'Kit Origen', origin: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', concept: 'A little piece of Jardín in every cup.', story: 'Shade-grown coffee from Finca La Matilde, shaped by the nature of Jardín.', cardOrigin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia · 1,750 m a.s.l.', cardProfile: 'Castillo · washed · chocolate, panela, orange and mandarin.', price: '$52.900 COP' },
-        { id: 'navidad-aromas', images: [{ src: '/images/christmas-originals/villa-martin-250g-real.jpg', alt: 'Original Villa Martín coffee package from Jardín' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'The four original Villa Martín Drip Coffee designs' }], name: 'Christmas with Antioquia aromas', nameEs: 'Navidad con aromas de Antioquia', nameEn: 'Christmas with Antioquia aromas', origin: 'TWO ANTIOQUIA ORIGINS', contents: 'Don Carlos coffee (250 g) · Villa Martín coffee (250 g) · 2 Villa Martín Drip Coffees · gift box and decoration', profile: 'Two specialty coffees from Antioquia, brought together in one gift.', concept: 'Two origins, one Colombian story.', story: 'A meeting of family coffee heritage from Andes and shade-grown coffee from Jardín.', cardOrigin: 'Andes and Jardín · Antioquia, Colombia.', cardProfile: 'Don Carlos: cinnamon, caramel, chocolate, mandarin, blackberry and panela. Villa Martín: chocolate, panela, orange and mandarin.', price: '$76.900 COP' },
-        { id: 'don-carlos-500g', images: [{ src: '/images/christmas-originals/don-carlos-500g-real.jpg', alt: 'Original Don Carlos 500 g coffee package by Kafesedna', orientation: 'rotated' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'The four original Villa Martín Drip Coffee designs' }], name: 'Don Carlos · 500 g', nameEs: 'Kit Don Carlos · 500 g', nameEn: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: 'Don Carlos coffee (500 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', concept: 'A story of tradition, ready to gift.', story: 'A coffee legacy from Don Carlos and his family, carried forward from the Andes of Antioquia.', cardOrigin: 'San Bartolo · Andes, Antioquia · 1,950 m a.s.l.', cardProfile: 'Castillo · washed · cinnamon, caramel, chocolate, mandarin, blackberry and panela.', price: '$79.900 COP' },
-        { id: 'pequenos-placeres', images: [{ src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'The four original Villa Martín Drip Coffee designs' }], name: 'Pequeños Placeres', nameEs: 'Pequeños Placeres', nameEn: 'Pequeños Placeres', origin: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA', contents: '4 Villa Martín Drip Coffees (4 × 10 g) · gift box and decoration', profile: 'Castillo · washed process · cinnamon, caramel, chocolate, blackberry and panela.', concept: 'Give yourself a pause.', story: 'Four little invitations to slow down and enjoy a good cup wherever you are.', cardOrigin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia · 1,750 m a.s.l.', cardProfile: 'Castillo · washed · cinnamon, caramel, chocolate, blackberry and panela.', price: '$19.900 COP' },
+        { id: 'experiencia', image: '/images/kit-experiencia-villa-martin.png', name: 'Kit Experience', nameEs: 'Kit Experiencia', nameEn: 'Kit Experience', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · French press (350 ml) · 2 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', price: '$89.900 COP', alt: 'Villa Martín Kit Experiencia with specialty coffee, a French press and two Drip Coffee sachets.' },
+        { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', nameEs: 'Kit Origen', nameEn: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Villa Martín coffee (250 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Castillo · gentle washed process · chocolate, panela, orange and mandarin.', price: '$52.900 COP', alt: 'Villa Martín Kit Origen with a 250 g specialty coffee bag and four Drip Coffee sachets.' },
+        { id: 'navidad-aromas', image: '/images/kits-navidenos-safeena.png', name: 'Christmas with Antioquia aromas', nameEs: 'Navidad con aromas de Antioquia', nameEn: 'Christmas with Antioquia aromas', origin: 'TWO ANTIOQUIA ORIGINS', contents: 'Don Carlos coffee (250 g) · Villa Martín coffee (250 g) · 2 Villa Martín Drip Coffees · gift box and decoration', profile: 'Two specialty coffees from Antioquia, brought together in one gift.', price: '$76.900 COP', alt: 'Christmas kit featuring Don Carlos and Villa Martín coffee from two Antioquia origins, with Drip Coffee sachets and a gift box.' },
+        { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Don Carlos · 500 g', nameEs: 'Kit Don Carlos · 500 g', nameEn: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: 'Don Carlos coffee (500 g) · 4 Villa Martín Drip Coffees · gift box and decoration', profile: 'Cinnamon, caramel, chocolate, mandarin, blackberry and panela.', price: '$79.900 COP', alt: 'Don Carlos Christmas coffee kit with a 500 g bag and four Drip Coffee sachets.' },
+        { id: 'pequenos-placeres', image: '/images/kit-pequenos-placeres.png', name: 'Pequeños Placeres', nameEs: 'Pequeños Placeres', nameEn: 'Pequeños Placeres', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '4 Villa Martín Drip Coffees (4 × 10 g) · gift box and decoration', profile: 'Castillo · washed process · cinnamon, caramel, chocolate, blackberry and panela.', price: '$19.900 COP', alt: 'SAFEENA Pequeños Placeres kit with four Villa Martín Drip Coffee sachets, gift box and decoration.' },
       ],
     },
     network: {
@@ -242,26 +228,12 @@ const content = {
     christmasKits: {
       eyebrow: 'SAFEENA · REGALO DE TEMPORADA',
       title: <>Esta Navidad,<br />regala momentos<br /><em>que tienen origen.</em></>,
-      campaignLine: 'Hay regalos que se abren, y otros que se convierten en momentos inolvidables.',
-      body: 'Más que un regalo de café: un pedacito de Colombia, elegido con cariño y conectado con las personas y los lugares detrás de cada taza.',
-      highlights: ['Don Carlos · tradición familiar y legado cafetero', 'Villa Martín · café bajo sombra en Jardín', 'Drips · pequeños momentos, sin complicaciones'],
-      dedicationLabel: 'UNA NOTA DE SAFEENA',
-      dedication: 'Preparamos este detalle pensando en esos pequeños momentos que hacen la vida especial. Esperamos que disfrutes cada taza tanto como nosotros disfrutamos llevarla hasta ti.',
-      storiesTitle: 'Cada café lleva una historia.',
-      stories: [
-        { title: 'Don Carlos', text: 'Un legado familiar arraigado en la tradición cafetera de los Andes colombianos.' },
-        { title: 'Villa Martín', text: 'Café cultivado a la sombra, naturaleza y origen de montaña en Jardín, Antioquia.' },
-        { title: 'Drip Coffee', text: 'Una buena taza, lista para esos pequeños momentos que quieres hacer tuyos.' },
-      ],
-      includedCard: 'Cada kit incluye una tarjeta de origen SAFEENA con la historia del café, su perfil sensorial y una dedicatoria.',
-      originCardLabel: 'TU TARJETA DE ORIGEN',
-      originLabel: 'ORIGEN',
-      sensoryLabel: 'PERFIL SENSORIAL',
+      body: 'Una colección para compartir café colombiano de especialidad y las historias de origen de Antioquia con quienes más quieres.',
+      highlights: ['Dos orígenes de Antioquia', 'Café colombiano de especialidad', 'Drip Coffee para preparar donde estés'],
       cta: 'Descubre nuestros kits',
       note: 'Elige un kit y haz tu pedido por WhatsApp en español o en inglés.',
       discover: 'Descubre nuestros kits navideños',
-      imageAlt: 'Empaque original de café especial Villa Martín de 250 g, fotografiado en su origen.',
-      imageCaption: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA',
+      imageAlt: 'Campaña navideña SAFEENA con los cafés Don Carlos, Villa Martín, sobres de Drip Coffee y un regalo con cinta roja.',
       catalogEyebrow: 'LA COLECCIÓN NAVIDEÑA',
       catalogTitle: 'Elige cómo compartir el origen.',
       catalogBody: 'Cinco opciones de regalo con café colombiano de especialidad y precios sugeridos en pesos colombianos.',
@@ -273,11 +245,11 @@ const content = {
       orderInSpanish: 'Pedir este kit por WhatsApp en español',
       orderInEnglish: 'Pedir este kit por WhatsApp en inglés',
       kits: [
-        { id: 'experiencia', images: [{ src: '/images/christmas-originals/villa-martin-250g-real.jpg', alt: 'Empaque original de café Villa Martín de 250 g' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'Los cuatro diseños originales de Drip Coffee Villa Martín' }], name: 'Kit Experiencia', nameEs: 'Kit Experiencia', nameEn: 'Kit Experience', origin: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA', contents: 'Café Villa Martín (250 g) · prensa francesa (350 ml) · 2 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', concept: 'Un ritual para compartir.', story: 'Un ritual de café sin afán que lleva el cuidado de un origen de montaña hasta la mesa.', cardOrigin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia · 1.750 m s. n. m.', cardProfile: 'Castillo · lavado · chocolate, panela, naranja y mandarina.', price: '$89.900 COP' },
-        { id: 'origen', images: [{ src: '/images/christmas-originals/villa-martin-250g-real.jpg', alt: 'Empaque original de café Villa Martín de Jardín' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'Los cuatro diseños originales de Drip Coffee Villa Martín' }], name: 'Kit Origen', nameEs: 'Kit Origen', nameEn: 'Kit Origen', origin: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA', contents: 'Café Villa Martín (250 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', concept: 'Un pedacito de Jardín en cada taza.', story: 'Café cultivado a la sombra en Finca La Matilde, hecho con la naturaleza de Jardín.', cardOrigin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia · 1.750 m s. n. m.', cardProfile: 'Castillo · lavado · chocolate, panela, naranja y mandarina.', price: '$52.900 COP' },
-        { id: 'navidad-aromas', images: [{ src: '/images/christmas-originals/villa-martin-250g-real.jpg', alt: 'Empaque original de café Villa Martín de Jardín' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'Los cuatro diseños originales de Drip Coffee Villa Martín' }], name: 'Navidad con aromas de Antioquia', nameEs: 'Navidad con aromas de Antioquia', nameEn: 'Christmas with Antioquia aromas', origin: 'DOS ORÍGENES DE ANTIOQUIA', contents: 'Café Don Carlos (250 g) · café Villa Martín (250 g) · 2 Drip Coffees Villa Martín · caja y decoración', profile: 'Dos cafés especiales de Antioquia reunidos en un mismo regalo.', concept: 'Dos orígenes, una historia colombiana.', story: 'El legado cafetero familiar de Andes se encuentra con el café cultivado a la sombra de Jardín.', cardOrigin: 'Andes y Jardín · Antioquia, Colombia.', cardProfile: 'Don Carlos: canela, caramelo, chocolate, mandarina, mora y panela. Villa Martín: chocolate, panela, naranja y mandarina.', price: '$76.900 COP' },
-        { id: 'don-carlos-500g', images: [{ src: '/images/christmas-originals/don-carlos-500g-real.jpg', alt: 'Empaque original de café Don Carlos de 500 g, producido por Kafesedna', orientation: 'rotated' }, { src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'Los cuatro diseños originales de Drip Coffee Villa Martín' }], name: 'Kit Don Carlos · 500 g', nameEs: 'Kit Don Carlos · 500 g', nameEn: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: 'Café Don Carlos (500 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', concept: 'Una historia de tradición para regalar.', story: 'El legado cafetero de Don Carlos y su familia continúa desde las montañas de Antioquia.', cardOrigin: 'San Bartolo · Andes, Antioquia · 1.950 m s. n. m.', cardProfile: 'Castillo · lavado · canela, caramelo, chocolate, mandarina, mora y panela.', price: '$79.900 COP' },
-        { id: 'pequenos-placeres', images: [{ src: '/images/christmas-originals/villa-martin-drips-real.jpg', alt: 'Los cuatro diseños originales de Drip Coffee Villa Martín' }], name: 'Pequeños Placeres', nameEs: 'Pequeños Placeres', nameEn: 'Pequeños Placeres', origin: 'VILLA MARTÍN · JARDÍN, ANTIOQUIA', contents: '4 Drip Coffees Villa Martín (4 × 10 g) · caja y decoración', profile: 'Castillo · proceso lavado · canela, caramelo, chocolate, mora y panela.', concept: 'Regálate una pausa.', story: 'Cuatro invitaciones a bajar el ritmo y disfrutar una buena taza donde estés.', cardOrigin: 'Finca La Matilde · Vereda San Bartolo · Jardín, Antioquia · 1.750 m s. n. m.', cardProfile: 'Castillo · lavado · canela, caramelo, chocolate, mora y panela.', price: '$19.900 COP' },
+        { id: 'experiencia', image: '/images/kit-experiencia-villa-martin.png', name: 'Kit Experiencia', nameEs: 'Kit Experiencia', nameEn: 'Kit Experience', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Café Villa Martín (250 g) · prensa francesa (350 ml) · 2 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', price: '$89.900 COP', alt: 'Kit Experiencia de Villa Martín con café especial, prensa francesa y dos sobres de Drip Coffee.' },
+        { id: 'origen', image: '/images/kit-origen-villa-martin.png', name: 'Kit Origen', nameEs: 'Kit Origen', nameEn: 'Kit Origen', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: 'Café Villa Martín (250 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Castillo · proceso suave lavado · chocolate, panela, naranja y mandarina.', price: '$52.900 COP', alt: 'Kit Origen de Villa Martín con bolsa de café especial de 250 g y cuatro sobres de Drip Coffee.' },
+        { id: 'navidad-aromas', image: '/images/kits-navidenos-safeena.png', name: 'Navidad con aromas de Antioquia', nameEs: 'Navidad con aromas de Antioquia', nameEn: 'Christmas with Antioquia aromas', origin: 'DOS ORÍGENES DE ANTIOQUIA', contents: 'Café Don Carlos (250 g) · café Villa Martín (250 g) · 2 Drip Coffees Villa Martín · caja y decoración', profile: 'Dos cafés especiales de Antioquia reunidos en un mismo regalo.', price: '$76.900 COP', alt: 'Kit navideño con café Don Carlos y Villa Martín de dos orígenes antioqueños, sobres de Drip Coffee y caja de regalo.' },
+        { id: 'don-carlos-500g', image: '/images/kit-don-carlos-500g.png', name: 'Kit Don Carlos · 500 g', nameEs: 'Kit Don Carlos · 500 g', nameEn: 'Don Carlos · 500 g', origin: 'KAFESEDNA · ANDES, ANTIOQUIA', contents: 'Café Don Carlos (500 g) · 4 Drip Coffees Villa Martín · caja y decoración', profile: 'Canela, caramelo, chocolate, mandarina, mora y panela.', price: '$79.900 COP', alt: 'Kit navideño Don Carlos con bolsa de 500 g y cuatro sobres de Drip Coffee.' },
+        { id: 'pequenos-placeres', image: '/images/kit-pequenos-placeres.png', name: 'Pequeños Placeres', nameEs: 'Pequeños Placeres', nameEn: 'Pequeños Placeres', origin: 'VILLA MARTÍN · ANTIOQUIA', contents: '4 Drip Coffees Villa Martín (4 × 10 g) · caja y decoración', profile: 'Castillo · proceso lavado · canela, caramelo, chocolate, mora y panela.', price: '$19.900 COP', alt: 'Kit Pequeños Placeres de SAFEENA con cuatro sobres de Drip Coffee Villa Martín, caja y decoración.' },
       ],
     },
     network: {
@@ -1080,44 +1052,23 @@ function SafeenaWebsite() {
         <section className="christmas-kits section-shell" id="kits-navidenos" aria-labelledby="christmas-kits-title">
           <div className="christmas-kits__visual">
             <a className="christmas-kits__visual-link" href="#kits-disponibles" aria-label={t.christmasKits.discover}>
-              <img src="/images/christmas-originals/villa-martin-250g-real.jpg" alt={t.christmasKits.imageAlt} loading="lazy" decoding="async" />
-              <span className="christmas-kits__image-note">{t.christmasKits.imageCaption}</span>
+              <img src="/images/kits-navidenos-safeena.png" alt={t.christmasKits.imageAlt} loading="lazy" decoding="async" />
+              <span className="christmas-kits__image-note">SAFEENA · COLOMBIA</span>
             </a>
           </div>
           <div className="christmas-kits__copy">
             <p className="eyebrow eyebrow--light"><span className="eyebrow__line" />{t.christmasKits.eyebrow}</p>
             <h2 id="christmas-kits-title">{t.christmasKits.title}</h2>
-            <p className="christmas-kits__campaign-line">{t.christmasKits.campaignLine}</p>
             <p className="christmas-kits__body">{t.christmasKits.body}</p>
             <ul className="christmas-kits__highlights">
               {t.christmasKits.highlights.map((highlight, index) => (
                 <li key={highlight}><span>0{index + 1}</span>{highlight}</li>
               ))}
             </ul>
-            <div className="christmas-kits__dedication">
-              <span>{t.christmasKits.dedicationLabel}</span>
-              <p>{t.christmasKits.dedication}</p>
-            </div>
             <a className="button button--cream christmas-kits__cta" href="#kits-disponibles">
               {t.christmasKits.cta}<Arrow />
             </a>
             <p className="christmas-kits__note">{t.christmasKits.note}</p>
-          </div>
-        </section>
-
-        <section className="kit-stories section-shell" aria-labelledby="kit-stories-title">
-          <div className="kit-stories__heading">
-            <p className="eyebrow"><span className="eyebrow__line" />SAFEENA · COLOMBIA</p>
-            <h2 id="kit-stories-title">{t.christmasKits.storiesTitle}</h2>
-          </div>
-          <div className="kit-stories__grid">
-            {t.christmasKits.stories.map((story, index) => (
-              <article className="kit-story" key={story.title}>
-                <span className="kit-story__number">0{index + 1}</span>
-                <h3>{story.title}</h3>
-                <p>{story.text}</p>
-              </article>
-            ))}
           </div>
         </section>
 
@@ -1133,27 +1084,15 @@ function SafeenaWebsite() {
           <div className="kit-catalog__grid">
             {t.christmasKits.kits.map((kit, index) => (
               <article className="kit-card" key={kit.id}>
-                <div className={`kit-card__visual${kit.images.length > 1 ? ' kit-card__visual--gallery' : ''}`}>
-                  {kit.images.map((photo) => (
-                    <div className="kit-card__photo" key={photo.src + photo.alt}>
-                      <img className={photo.orientation === 'rotated' ? 'kit-card__photo--rotated' : ''} src={photo.src} alt={photo.alt} loading="lazy" decoding="async" />
-                    </div>
-                  ))}
+                <div className="kit-card__visual">
+                  <img src={kit.image} alt={kit.alt} loading="lazy" decoding="async" />
                   <span className="kit-card__number">0{index + 1}</span>
                 </div>
                 <div className="kit-card__copy">
                   <p className="kit-card__origin">{kit.origin}</p>
                   <h3>{kit.name}</h3>
-                  <p className="kit-card__concept">{kit.concept}</p>
-                  <p className="kit-card__story">{kit.story}</p>
                   <p className="kit-card__contents">{kit.contents}</p>
                   <p className="kit-card__profile">{kit.profile}</p>
-                  <div className="kit-card__origin-card">
-                    <span>{t.christmasKits.originCardLabel}</span>
-                    <p><strong>{t.christmasKits.originLabel} · </strong>{kit.cardOrigin}</p>
-                    <p><strong>{t.christmasKits.sensoryLabel} · </strong>{kit.cardProfile}</p>
-                    <small>{t.christmasKits.includedCard}</small>
-                  </div>
                   <p className="kit-card__price"><span>{t.christmasKits.priceLabel}</span><strong>{kit.price}</strong></p>
                   <div className="kit-card__actions">
                     <span className="kit-card__actions-prompt">{t.christmasKits.kitLanguagePrompt}</span>
