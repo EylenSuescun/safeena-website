@@ -494,6 +494,95 @@ const WhatsAppKitsLink = (kitName, language) => {
   return `https://wa.me/573197145828?text=${encodeURIComponent(message)}`
 }
 
+const customKitProducts = [
+  { id: 'villa-martin-250', price: 33000, name: { es: 'Villa Martín · café 250 g', en: 'Villa Martín · coffee 250 g' } },
+  { id: 'don-carlos-250', price: 31000, name: { es: 'Don Carlos · café 250 g', en: 'Don Carlos · coffee 250 g' } },
+  { id: 'don-carlos-500', price: 60000, name: { es: 'Don Carlos · café 500 g', en: 'Don Carlos · coffee 500 g' } },
+  { id: 'villa-martin-drip', price: 3500, name: { es: 'Drip Coffee Villa Martín · unidad (10 g)', en: 'Villa Martín Drip Coffee · single (10 g)' } },
+  { id: 'french-press', price: 44000, name: { es: 'Prensa francesa · 350 ml', en: 'French press · 350 ml' } },
+]
+
+const customKitPackagingPrice = 5900
+
+function formatCop(amount, language) {
+  return `${new Intl.NumberFormat(language === 'es' ? 'es-CO' : 'en-US').format(amount)} COP`
+}
+
+function CustomKitBuilder({ language }) {
+  const [quantities, setQuantities] = useState({})
+  const isSpanish = language === 'es'
+  const selectedItems = customKitProducts
+    .map((product) => ({ ...product, quantity: quantities[product.id] || 0 }))
+    .filter((product) => product.quantity > 0)
+  const itemSubtotal = selectedItems.reduce((total, product) => total + product.price * product.quantity, 0)
+  const total = itemSubtotal + (selectedItems.length ? customKitPackagingPrice : 0)
+  const createOrderUrl = (orderLanguage) => {
+    const message = orderLanguage === 'es'
+      ? `Hola SAFEENA, quiero cotizar este kit personalizado:\n${selectedItems.map((item) => `• ${item.quantity} × ${item.name.es} — ${formatCop(item.price * item.quantity, orderLanguage)}`).join('\n')}\n• Caja de regalo y decoración — ${formatCop(customKitPackagingPrice, orderLanguage)}\nTotal estimado: ${formatCop(total, orderLanguage)}\n\nPor favor, confirmen disponibilidad y costo de envío a mi ciudad. Prefiero atención en español.`
+      : `Hello SAFEENA, I would like a quote for this custom gift kit:\n${selectedItems.map((item) => `• ${item.quantity} × ${item.name.en} — ${formatCop(item.price * item.quantity, orderLanguage)}`).join('\n')}\n• Gift box and decoration — ${formatCop(customKitPackagingPrice, orderLanguage)}\nEstimated total: ${formatCop(total, orderLanguage)}\n\nPlease confirm availability and shipping cost to my city. I prefer assistance in English.`
+    return `https://wa.me/573197145828?text=${encodeURIComponent(message)}`
+  }
+  const setQuantity = (productId, change) => {
+    setQuantities((current) => ({ ...current, [productId]: Math.max(0, (current[productId] || 0) + change) }))
+  }
+
+  return (
+    <section className="kit-builder" id="kit-builder" aria-labelledby="kit-builder-title">
+      <div className="kit-builder__intro">
+        <p className="eyebrow"><span className="eyebrow__line" />{isSpanish ? 'ARMA TU REGALO' : 'BUILD YOUR GIFT'}</p>
+        <h3 id="kit-builder-title">{isSpanish ? 'Crea un kit a tu manera.' : 'Create a kit your way.'}</h3>
+        <p>{isSpanish ? 'Combina café de nuestros orígenes y accesorios. La caja con decoración se agrega una vez al total.' : 'Combine coffee from our origins and accessories. Gift packaging is added once to your total.'}</p>
+      </div>
+      <div className="kit-builder__layout">
+        <div className="kit-builder__products" aria-label={isSpanish ? 'Productos disponibles' : 'Available products'}>
+          {customKitProducts.map((product) => {
+            const quantity = quantities[product.id] || 0
+            return (
+              <article className="kit-builder__product" key={product.id}>
+                <div>
+                  <h4>{product.name[language]}</h4>
+                  <p>{formatCop(product.price, language)}{isSpanish ? ' · unidad' : ' · each'}</p>
+                </div>
+                <div className="kit-builder__quantity">
+                  <button type="button" onClick={() => setQuantity(product.id, -1)} disabled={!quantity} aria-label={`${isSpanish ? 'Quitar' : 'Remove'} ${product.name[language]}`}>−</button>
+                  <output aria-live="polite">{quantity}</output>
+                  <button type="button" onClick={() => setQuantity(product.id, 1)} aria-label={`${isSpanish ? 'Agregar' : 'Add'} ${product.name[language]}`}>+</button>
+                </div>
+              </article>
+            )
+          })}
+          <p className="kit-builder__packaging"><span>{isSpanish ? 'Incluye caja de regalo y decoración' : 'Includes gift box and decoration'}</span><strong>{formatCop(customKitPackagingPrice, language)}</strong></p>
+        </div>
+        <aside className="kit-builder__cart" aria-live="polite">
+          <div className="kit-builder__cart-heading">
+            <span>{isSpanish ? 'TU CARRITO' : 'YOUR CART'}</span>
+            <strong>{selectedItems.reduce((sum, item) => sum + item.quantity, 0).toString().padStart(2, '0')}</strong>
+          </div>
+          {selectedItems.length ? (
+            <>
+              <ul className="kit-builder__cart-list">
+                {selectedItems.map((item) => (
+                  <li key={item.id}><span>{item.quantity} × {item.name[language]}</span><strong>{formatCop(item.price * item.quantity, language)}</strong></li>
+                ))}
+                <li><span>{isSpanish ? 'Caja y decoración' : 'Gift box and decoration'}</span><strong>{formatCop(customKitPackagingPrice, language)}</strong></li>
+              </ul>
+              <p className="kit-builder__total"><span>{isSpanish ? 'TOTAL ESTIMADO' : 'ESTIMATED TOTAL'}</span><strong>{formatCop(total, language)}</strong></p>
+              <p className="kit-builder__shipping">{isSpanish ? 'Envíos dentro de Colombia. El valor del envío se confirma según tu ciudad.' : 'Shipping within Colombia. Delivery cost is confirmed based on your city.'}</p>
+              <div className="kit-builder__order-actions">
+                <a href={createOrderUrl('es')} target="_blank" rel="noreferrer">{isSpanish ? 'Continuar en WhatsApp · Español' : 'Continue on WhatsApp · Spanish'}<Arrow diagonal /></a>
+                <a href={createOrderUrl('en')} target="_blank" rel="noreferrer">{isSpanish ? 'Continuar en WhatsApp · Inglés' : 'Continue on WhatsApp · English'}<Arrow diagonal /></a>
+              </div>
+            </>
+          ) : (
+            <p className="kit-builder__empty">{isSpanish ? 'Agrega productos para ver aquí tu kit y su total.' : 'Add products to see your kit and total here.'}</p>
+          )}
+        </aside>
+      </div>
+      <p className="kit-builder__fineprint">{isSpanish ? 'El pedido se concreta por WhatsApp: SAFEENA confirma existencias y envío antes del pago.' : 'Your order is completed through WhatsApp: SAFEENA confirms stock and delivery before payment.'}</p>
+    </section>
+  )
+}
+
 function Logo({ language }) {
   return (
     <Link className="brand" to="/" aria-label={language === 'en' ? 'SAFEENA — home' : 'SAFEENA — inicio'}>
@@ -1209,6 +1298,11 @@ function SafeenaWebsite() {
               </article>
             ))}
           </div>
+          <div className="kit-catalog__custom-cta">
+            <p>{language === 'es' ? '¿Quieres combinar tus favoritos?' : 'Want to combine your favorites?'}</p>
+            <a href="#kit-builder" className="button button--dark">{language === 'es' ? 'Arma tu kit' : 'Build your kit'}<Arrow /></a>
+          </div>
+          <CustomKitBuilder language={language} />
         </section>
 
         <section className="values section-shell" aria-labelledby="values-title">
